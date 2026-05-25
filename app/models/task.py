@@ -9,6 +9,10 @@ class Task(SQLModel, table=True):
     category: str
     priority: str
     due_date: str
+    start_time: str
+    end_time: str
+    notes: str
     period: str
-
     completed: bool = False
+
+    user_id: int
